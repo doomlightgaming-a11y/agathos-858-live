@@ -1,11 +1,11 @@
 {
  "product": "Agathos 858-2026",
- "version": "v880.3",
- "installer": "AgathosSetup858-2026-v880.3.exe",
- "md5": "55463ea09d30f080a5ec4dcae9af9a54",
- "size": 72455341,
- "built": "2026-12-02 02:21",
- "notes": "v880.3: a third Trade model in the control panel, VOLUME GAP: the bot buys at the B and sells at the S of the chart's Volume Gap indicators (15-second tab), one trade at a time, every entry with its stop (the gap's far edge) and its limit (one-to-one) resting at the broker; entries 09:30-15:55 ET, flat by 15:59. It is OFF unless you choose it in the panel; Agathos and Rolling Hillside trade exactly as in v880.2, and the chart is unchanged. MEASURED before release on 26 sessions of 15-second bars (Oct 23 - Nov 30, 2 contracts, no day limit): 711 trades, 334 reached the limit, the total was a loss, 16 of 26 days lost. Try it on a practice account first.",
- "installer_url": "https://github.com/doomlightgaming-a11y/agathos-858-live/releases/download/v880.3/AgathosSetup858-2026-v880.3.exe",
- "source": "AgathosSetup858-2026-v880.3.exe"
+ "version": "v880.4",
+ "installer": "AgathosSetup858-2026-v880.4.exe",
+ "md5": "2d3944a9ed4524fb4fde8d6159bea164",
+ "size": 72458250,
+ "built": "2026-12-05 16:49",
+ "notes": "v880.4: the Volume Gap trade model replaces Rolling Hillside. A control panel that was set to Rolling Hillside now trades Volume Gap by itself; nothing to change by hand. The Agathos model and every other setting are unchanged.",
+ "installer_url": "https://github.com/doomlightgaming-a11y/agathos-858-live/releases/download/v880.4/AgathosSetup858-2026-v880.4.exe",
+ "source": "AgathosSetup858-2026-v880.4.exe"
 }
