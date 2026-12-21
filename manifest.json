@@ -1,11 +1,11 @@
 {
  "product": "Agathos 858-2026",
- "version": "v880.5",
- "installer": "AgathosSetup858-2026-v880.5.exe",
- "md5": "d966467f1024fff22f61779a58041df1",
- "size": 72471070,
- "built": "2026-12-09 14:47",
- "notes": "v880.5: Volume Gap trading hours. The control panel has a new row 'Volume Gap: trade from / until (ET)': set the cut-off (for example until 12:00) before you press Start; no new Volume Gap trade opens outside those hours (an open trade keeps its stop and its limit). The bot's log now writes one line for every B / S mark: traded, or the reason it was not. The 858 model, the bridge and the chart are unchanged.",
- "installer_url": "https://github.com/doomlightgaming-a11y/agathos-858-live/releases/download/v880.5/AgathosSetup858-2026-v880.5.exe",
- "source": "AgathosSetup858-2026-v880.5.exe"
+ "version": "v880.6",
+ "installer": "AgathosSetup858-2026-v880.6.exe",
+ "md5": "3011dcb23741acca900bb0d6d1e40e70",
+ "size": 72525114,
+ "built": "2026-12-21 11:01",
+ "notes": "v880.6: the 15-second and 30-second tabs now show the live candle (before, a candle appeared only after it closed) and each closed candle arrives about a second after its close. Volume Gap: a gap under 5 points is not drawn and not traded. The time axis shows the seconds on every tab under one minute. The 858 model and the bridge are unchanged.",
+ "installer_url": "https://github.com/doomlightgaming-a11y/agathos-858-live/releases/download/v880.6/AgathosSetup858-2026-v880.6.exe",
+ "source": "AgathosSetup858-2026-v880.6.exe"
 }
